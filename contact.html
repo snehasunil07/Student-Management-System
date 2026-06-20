@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="movieApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .contact-container{
+            width: 500px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #0056b3;
+        }
+
+        .details{
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body ng-controller="contactCtrl">
+
+    <div class="contact-container">
+
+        <h2>Contact Us</h2>
+
+        <p>Contact Us:9876543212</p>
+        <p>Email:studentapp@gmail.com</p>
+        <br>
+
+        <p>
+            Have questions, suggestions, or feedback about our site?
+            Send us a message and we'll get back to you soon.
+        </p>
+
+        <label>Name:</label>
+        <input type="text" ng-model="name" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" ng-model="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea ng-model="message"
+                  rows="5"
+                  placeholder="Type your message here">
+        </textarea>
+
+        <button ng-click="sendMessage()">
+            Send Message
+        </button>
+
+        
+
+    </div>
+
+</body>
+</html>
